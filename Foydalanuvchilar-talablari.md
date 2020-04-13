@@ -4,13 +4,10 @@
 Bu proyekt har bir zamonaviy kompaniyalarda ishlatiladi.Proyektning maqsadi foydalanuvchilar tomonidan kompaniyaga yuborilgan **Online Ariza**larni qayta ishlash tizimini yaratish.
 
 ## Loyihaning asosiy foydalanuvchilari
-
 * Kompaniya menejerlari
 * Kompaniya mijozlari
-
 ## Loyihaga qo'yiladigan talablar
 ### Umumiy.
-
 Talab 1.Registratsiya\Avtorizatsiya: _auth_ qismini yaratish(lekin foydalanuvchilar 2 role da bo'lishi kerak:menejer va mijoz).\n
 Talab 2._Foydalanuvchi_lar mustaqil ravishda ro'yxatdan o'tishadi,lekin _Meneger_ allaqachon dastur tugatilganda ro'yxatdan o'tgan bo'lishi kerak.
 Talab 3.Hamma sahifa va imkoniyatlar faqat Avtorizatsiya qilingan foydalanuvchilarga ochilishi kerak va ularning rollari bo'yicha
