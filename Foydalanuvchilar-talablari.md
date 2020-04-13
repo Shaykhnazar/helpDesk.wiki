@@ -5,8 +5,10 @@
 Bu proyekt har bir zamonaviy kompaniyalarda ishlatiladi.Proyektning maqsadi foydalanuvchilar tomonidan kompaniyaga yuborilgan **Online Ariza**larni qayta ishlash tizimini yaratish.
 
 ##Loyihaning asosiy foydalanuvchilari
+
 * Kompaniya menejerlari
 * Kompaniya mijozlari
+
 ##Loyihaga qo'yiladigan talablar
 ### Umumiy.
 
