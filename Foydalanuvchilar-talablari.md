@@ -1,15 +1,17 @@
 # Support HelpDesk System
 
 ## Masalaning qo'yilishi
-Bu proyekt har bir zamonaviy kompaniyalarda ishlatiladi.Proyektning maqsadi foydalanuvchilar tomonidan kompaniyaga yuborilgan **Online Ariza**larni qayta ishlash tizimini yaratish.
+Bu proyekt har bir zamonaviy kompaniyalarda ishlatiladi.Proyektning maqsadi foydalanuvchilar tomonidan kompaniyaga yuborilgan **Online Ariza** larni qayta ishlash tizimini yaratish.
 
 ## Loyihaning asosiy foydalanuvchilari
 * Kompaniya menejerlari
 * Kompaniya mijozlari
 ## Loyihaga qo'yiladigan talablar
 ### Umumiy.
-Talab 1.Registratsiya\Avtorizatsiya: _auth_ qismini yaratish(lekin foydalanuvchilar 2 role da bo'lishi kerak:menejer va mijoz).\n
-Talab 2._Foydalanuvchi_lar mustaqil ravishda ro'yxatdan o'tishadi,lekin _Meneger_ allaqachon dastur tugatilganda ro'yxatdan o'tgan bo'lishi kerak.
+Talab 1.Registratsiya\Avtorizatsiya: _auth_ qismini yaratish(lekin foydalanuvchilar 2 role da bo'lishi kerak:menejer va mijoz).
+
+Talab 2. _Foydalanuvchi_ lar mustaqil ravishda ro'yxatdan o'tishadi,lekin _Meneger_ allaqachon dastur tugatilganda ro'yxatdan o'tgan bo'lishi kerak.
+
 Talab 3.Hamma sahifa va imkoniyatlar faqat Avtorizatsiya qilingan foydalanuvchilarga ochilishi kerak va ularning rollari bo'yicha
 
 ### Mijozlar.
@@ -18,7 +20,7 @@ Talab 5.Mijoz sifatida o'zining barcha arizalarini ko'ra olishi kerak.
 Talab 6.Mijoz sifatida hali yopilmagan eski arizaga (yaratishga o'xshash formada) javob bera olishi kerak.
 Talab 7.Mijoz faqat 1 kunda 1 marta ariza yarata olishi kerak.
 Talab 8.Mijoz ariza yaratish formasida: mavzu va xabar, fayl kiritish maydonlari "Yuborish" tugmasi bo'lishi kerak.
-Talab 9.Mijoz ariza yaratganida formaga kiritgan barcha ma'lumotlari bilan _Meneger_ning pochtasiga xabar yuborilishi kerak.
+Talab 9.Mijoz ariza yaratganida formaga kiritgan barcha ma'lumotlari bilan _Meneger_ ning pochtasiga xabar yuborilishi kerak.
 Talab 10.Mijoz istalgan paytda arizani yopa olishi kerak.
 Talab 11.Mijoz arizaga javob berganida yoki uni yopganida qabul qiluvchi menegerning pochtasiga xabar jo'natilishi kerak.
 
